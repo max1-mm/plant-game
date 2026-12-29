@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "plantgame",
+  "version": "${version}",
+  "name": "Plant Game",
+  "description": "Grow, breed and hybridise plants, and raise pets. Open with /plants. Needed on both server and client.",
+  "authors": ["max1_mm"],
+  "environment": "*",
+  "entrypoints": { "main": ["plantgame.PlantGameMod"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
